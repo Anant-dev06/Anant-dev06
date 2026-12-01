@@ -138,10 +138,7 @@ An interactive product landing page inspired by Apple, featuring advanced animat
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anant-dev06&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anant-dev06&layout=donut&theme=tokyonight&hide_border=true&border_radius=12&langs_count=6" height="180" alt="Top Languages"/>
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=anant-dev06&theme=tokyonight&hide_border=true&border_radius=12" width="80%" alt="GitHub Streak"/>
@@ -149,15 +146,6 @@ An interactive product landing page inspired by Apple, featuring advanced animat
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anant-dev06&theme=tokyo-night&hide_border=true&radius=12&area=true" width="100%" alt="Contribution Activity"/>
-</p>
-
----
 
 <!-- PROFILE SUMMARY -->
 
@@ -175,13 +163,6 @@ An interactive product landing page inspired by Apple, featuring advanced animat
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anant-dev06&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph"/>
-</p>
-
----
 
 ## 🌍 Connect With Me
 
