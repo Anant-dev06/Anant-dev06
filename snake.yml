@@ -20,9 +20,11 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
          
+
 outputs: |
-  dist/github-contribution-grid-snake.svg?color_snake=%23C084FC&color_dots=%230D0B14,%23251B3A,%234C3475,%238B5CF6,%23DDD6FE
-  dist/github-contribution-grid-snake-dark.svg?color_snake=%23C084FC&color_dots=%230D0B14,%23251B3A,%234C3475,%238B5CF6,%23DDD6FE
+  dist/github-contribution-grid-snake.svg?color_snake=%2339D353&color_dots=%23161B22,%230E4429,%23006D32,%2326A641,%2339D353
+  dist/github-contribution-grid-snake-dark.svg?color_snake=%2339D353&color_dots=%23161B22,%230E4429,%23006D32,%2326A641,%2339D353
+
 
 
       - name: Publish snake
