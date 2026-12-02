@@ -15,9 +15,7 @@ Aspiring Frontend Developer • Creative Problem Solver • Future Software Engi
   Currently growing my frontend skills and working towards a software engineering career in Japan.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anant-dev06&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile views"/>
-</p>
+
 
 ---
 
