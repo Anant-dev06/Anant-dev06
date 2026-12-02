@@ -19,9 +19,11 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+         
+outputs: |
+  dist/github-contribution-grid-snake.svg?color_snake=%23C084FC&color_dots=%230D0B14,%23251B3A,%234C3475,%238B5CF6,%23DDD6FE
+  dist/github-contribution-grid-snake-dark.svg?color_snake=%23C084FC&color_dots=%230D0B14,%23251B3A,%234C3475,%238B5CF6,%23DDD6FE
+
 
       - name: Publish snake
         uses: crazy-max/ghaction-github-pages@v4
