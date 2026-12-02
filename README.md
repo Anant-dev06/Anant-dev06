@@ -1,199 +1,158 @@
 
-<h1 align="center">Hi 👋, I'm Anant Shrotriya</h1>
+<div align="center">
 
-<h3 align="center">
-Aspiring Frontend Developer • Creative Problem Solver • Future Software Engineer in Japan 🇯🇵
-</h3>
+# ANANT SHROTRIYA
 
-<p align="center">
-  <img src="anant-shrotriya-loader-ezgif.gif" width="800" alt="Anant Shrotriya animated banner"/>
-</p>
+### Aspiring Frontend Developer · Creative Problem Solver · Future Software Engineer in Japan 🇯🇵
 
-<p align="center">
-  Building modern, responsive, and interactive web experiences through clean code and creative UI design.
-  <br/>
-  Currently growing my frontend skills and working towards a software engineering career in Japan.
-</p>
+Building thoughtful, responsive and interactive web experiences.
 
+<a href="https://linkedin.com/in/anant-shrotriya-in">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/anant-dev06">
+  <img src="https://img.shields.io/badge/GitHub-Follow-111111?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=anant-dev06&style=flat-square&color=111111&label=PROFILE+VIEWS"/>
 
-
----
-
-## 🚀 About Me
-
-- 💻 Focused on learning and building modern frontend experiences.
-- 🎨 Passionate about UI/UX, animations, and smooth interactions.
-- 🌱 Currently learning **React.js** and strengthening my JavaScript fundamentals.
-- ⚡ Exploring GSAP, reusable components, and modern frontend practices.
-- 🇯🇵 Learning Japanese while preparing for a future career in Japan's IT industry.
-- 🤝 Open to collaborating with developers and working on creative projects.
-- 💡 I enjoy turning ideas into beautiful and functional websites.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-### Languages
+I'm focused on building modern frontend experiences with clean code, thoughtful interfaces and smooth interactions.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript"/>
-</p>
-
-### Frameworks & Libraries
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,gsap" alt="React Tailwind GSAP"/>
-</p>
-
-### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git GitHub VS Code Figma"/>
-</p>
-
-### 🌱 Currently Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react" alt="React"/>
-</p>
+- 💻 Currently learning **React.js** and strengthening JavaScript fundamentals.
+- 🎨 Interested in UI development, animations and responsive design.
+- ⚡ Building projects with HTML, CSS, JavaScript, GSAP and Tailwind CSS.
+- 🇯🇵 Learning Japanese and working towards a career in Japan's IT industry.
+- 🤝 Open to connecting and collaborating with other developers.
 
 ---
 
-## 📂 Featured Projects
+## Tech Stack
+
+<div align="center">
+
+**Core Technologies**
+
+<img src="https://skillicons.dev/icons?i=html,css,js"/>
+
+**Libraries & Styling**
+
+<img src="https://skillicons.dev/icons?i=react,gsap,tailwind"/>
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma"/>
+
+</div>
+
+---
+
+## Selected Work
 
 ### 🌐 Personal Portfolio
 
-A modern developer portfolio featuring smooth scrolling, animations, responsive layouts, and a premium dark theme.
+A personal developer portfolio focused on responsive layouts, smooth scrolling and animation.
 
-<a href="https://anant-dev06.github.io/My-Portfolio/">🔗 Live Demo</a> •
-<a href="https://github.com/anant-dev06/My-Portfolio">📁 Source Code</a>
+[Live Demo](https://anant-dev06.github.io/My-Portfolio/) · [Source Code](https://github.com/anant-dev06/My-Portfolio)
 
-**Tech Stack:** HTML • CSS • JavaScript • GSAP • Lenis
-
----
+`HTML` `CSS` `JavaScript` `GSAP` `Lenis`
 
 ### 🚗 Ferrari Landing Page
 
-A luxury-inspired landing page with smooth GSAP animations, responsive design, and immersive user interactions.
+A luxury-inspired landing page featuring immersive visuals, responsive design and GSAP interactions.
 
-<a href="https://anant-dev06.github.io/Ferrari-F1/">🔗 Live Demo</a> •
-<a href="https://github.com/anant-dev06/Ferrari-F1">📁 Source Code</a>
+[Live Demo](https://anant-dev06.github.io/Ferrari-F1/) · [Source Code](https://github.com/anant-dev06/Ferrari-F1)
 
-**Tech Stack:** HTML • CSS • JavaScript • GSAP
-
----
+`HTML` `CSS` `JavaScript` `GSAP`
 
 ### 🚘 BMW Creative Clone
 
-A redesigned BMW website focused on premium UI design, creative layouts, and smooth animations.
+A creative BMW website concept exploring premium layouts, visual hierarchy and animation.
 
-<a href="https://anant-dev06.github.io/BMW-Creative.clone/">🔗 Live Demo</a> •
-<a href="https://github.com/anant-dev06/BMW-Creative.clone">📁 Source Code</a>
+[Live Demo](https://anant-dev06.github.io/BMW-Creative.clone/) · [Source Code](https://github.com/anant-dev06/BMW-Creative.clone)
 
-**Tech Stack:** HTML • CSS • JavaScript • GSAP
-
----
+`HTML` `CSS` `JavaScript` `GSAP`
 
 ### 🎧 Apple AirPods Landing Page
 
-An interactive product landing page inspired by Apple, featuring advanced animations and scroll-based effects.
+An interactive product landing page inspired by Apple's visual presentation and scroll-based storytelling.
 
-<sub>Note: This project is currently not responsive.</sub>
+[Live Demo](https://anant-dev06.github.io/Airpods-landing-gsap/) · [Source Code](https://github.com/anant-dev06/Airpods-landing-gsap)
 
-<a href="https://anant-dev06.github.io/Airpods-landing-gsap/">🔗 Live Demo</a> •
-<a href="https://github.com/anant-dev06/Airpods-landing-gsap">📁 Source Code</a>
+`HTML` `CSS` `JavaScript` `GSAP`
 
-**Tech Stack:** HTML • CSS • JavaScript • GSAP
-
----
-
-## 🎯 2026 Goals
-
-- [x] Strengthen JavaScript fundamentals
-- [x] Build multiple frontend projects
-- [ ] Develop advanced React.js projects
-- [ ] Learn React Hooks and state management
-- [ ] Improve frontend architecture and code quality
-- [ ] Build more accessible and responsive websites
-- [ ] Prepare for JLPT
-- [ ] Secure a frontend development internship
+> Note: The AirPods project is currently not responsive.
 
 ---
 
-## 💡 What I Enjoy Building
+## Current Focus
 
-- ✨ Creative Landing Pages
-- 🎨 Modern UI Designs
-- ⚡ Interactive Websites
-- 📱 Responsive Interfaces
-- 🚀 Smooth Animations
-- 🌙 Minimal and Dark Theme Experiences
-
----
-
-
-<!-- GITHUB STATISTICS -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=anant-dev06&theme=tokyonight&hide_border=true&border_radius=12" width="80%" alt="GitHub Streak"/>
-</p>
+| Area | Working On |
+|---|---|
+| React.js | JSX, components, props and state |
+| JavaScript | Fundamentals and problem-solving |
+| Frontend | Reusable UI and responsive layouts |
+| Animation | GSAP and meaningful interactions |
+| Japanese | Consistent language study |
 
 ---
 
+## GitHub Overview
 
-<!-- PROFILE SUMMARY -->
+<div align="center">
 
-<h2 align="center">✨ Profile Overview</h2>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=anant-dev06&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true"/>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anant-dev06&theme=tokyonight" width="100%" alt="Profile Summary"/>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anant-dev06&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=AAAAAA&langs_count=6"/>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anant-dev06&theme=tokyonight" width="32%" alt="Repositories per language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anant-dev06&theme=tokyonight" width="32%" alt="Most commit language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anant-dev06&theme=tokyonight" width="32%" alt="Profile stats"/>
-</p>
+<br/>
 
----
+<img width="70%" src="https://streak-stats.demolab.com?user=anant-dev06&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777"/>
 
+</div>
 
-## 🌍 Connect With Me
+### Contribution Activity
 
-<p align="center">
-  <a href="https://linkedin.com/in/anant-shrotriya-in">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/anant-dev06">
-    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
-  </a>
-</p>
+<div align="center">
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anant-dev06&bg_color=00000000&color=AAAAAA&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 
-## 💭 A Thought I Believe In
+</div>
 
-<blockquote align="center">
-  "Great user experiences are built one thoughtful interaction at a time."
-</blockquote>
+### Contribution Snake
 
-<h3 align="center">自分の道を行く。</h3>
+<div align="center">
 
-<p align="center">
-  <i>Follow your own path.</i>
-  <br/><br/>
-  <b>Stay dedicated. Great things take time.</b>
-</p>
+<img src="https://raw.githubusercontent.com/anant-dev06/anant-dev06/output/github-contribution-grid-snake.svg" width="100%"/>
+
+</div>
 
 ---
 
-<p align="center">
-  Thanks for visiting my profile! ⭐
-  <br/>
-  If you like my work, consider giving a ⭐ to my repositories.
-</p>
+## Beyond Code
+
+I'm learning Japanese as part of my long-term goal of building a software engineering career in Japan.
+
+<div align="center">
+
+### 自分の道を行く。
+
+*Follow your own path.*
+
+**Stay dedicated. Great things take time.**
+
+</div>
+
+---
+
+<div align="center">
+
+Thanks for stopping by!
+
+If you find something interesting here, feel free to explore my repositories. ⭐
+
+</div>
