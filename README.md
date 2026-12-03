@@ -105,9 +105,7 @@ An interactive product landing page inspired by Apple's visual presentation and 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anant-dev06&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anant-dev06&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=AAAAAA&langs_count=6"/>
 
 <br/>
 
@@ -115,13 +113,6 @@ An interactive product landing page inspired by Apple's visual presentation and 
 
 </div>
 
-### Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anant-dev06&bg_color=00000000&color=AAAAAA&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
-
-</div>
 
 ### Contribution Snake
 
