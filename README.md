@@ -85,7 +85,7 @@ An interactive product landing page inspired by Apple's visual presentation and 
 
 `HTML` `CSS` `JavaScript` `GSAP`
 
-> Note: The AirPods project is currently not responsive.
+
 
 ---
 
